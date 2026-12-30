@@ -45,25 +45,13 @@
 
 ---
 
-### `04 // GitHub Activity`
-
-
----
 
 ### `04 // GitHub Activity`
 
 <div align="center">
 
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=Dhairya-code&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B0F17&title_color=22D3EE&icon_color=818CF8&text_color=E2E8F0"
-    alt="Dhairya Verma GitHub Stats"
-    width="49%"
-  />
+<img src="https://github-stats-extended.vercel.app/api?username=Dhairya-code&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B0F17&title_color=22D3EE&icon_color=818CF8&text_color=E2E8F0" width="49%" alt="GitHub Stats"/>
 
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dhairya-code&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B0F17&title_color=22D3EE&text_color=E2E8F0"
-    alt="Dhairya Verma Top Languages"
-    width="49%"
-  />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Dhairya-code&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B0F17&title_color=22D3EE&text_color=E2E8F0" width="49%" alt="Top Languages"/>
 
 </div>
